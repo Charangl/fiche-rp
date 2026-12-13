@@ -95,7 +95,7 @@
 
 .owen-sign .owen-quote {
   position: absolute;
-  top: 120px;
+  top: 118px;
   z-index: 2;
   width: 140px;
   text-align: end;
@@ -107,7 +107,7 @@
 
 .owen-sign .owen-quote span {
   position: absolute;
-  top: -8px;
+  top: -5px;
   left: 1px;
   font: 28px Georgia, serif;
   color: var(--ice);
