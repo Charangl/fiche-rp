@@ -80,7 +80,7 @@
   height: 80px;
   object-fit: cover;
   border-radius: 50px 0;
-  filter: grayscale(10%) contrast(1.2);
+  filter: grayscale(15%) contrast(1.1);
 }
 
 .owen-imgs img:first-child {
