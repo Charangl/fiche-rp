@@ -23,7 +23,7 @@
   height: 60px;
   background: url('https://media.tenor.com/0Lz7N4nCiTEAAAAj/money.gif') center/contain no-repeat;
   z-index: 4;
-  filter: hue-rotate(101deg) saturate(.4);
+  filter: hue-rotate(101deg) saturate(.4) opacity(0.9);
 }
 .owen-sign:before {
   content: '$';
