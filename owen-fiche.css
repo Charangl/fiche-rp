@@ -28,9 +28,9 @@
 .owen-sign:before {
   content: '$';
   position: absolute;
-  top: -10px;
+  top: -6px;
   right: 5px;
-  font: 600 180px 'Cinzel', serif;
+  font: 700 170px 'Cinzel', serif;
   color: #6da0b2;
   opacity: .12;
   transform: rotate(14deg);
